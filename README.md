@@ -9,8 +9,6 @@
 - Node.js ≥ 20
 - Docker (for PostgreSQL)
 
-### Quick Start
-
 ```bash
 # 1. Install dependencies
 npm install
